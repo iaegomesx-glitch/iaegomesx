@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>João - Consultoria Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Reset e estilo base */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Montserrat',sans-serif;background:#f5f5f5;color:#333;scroll-behavior:smooth;}
+a{text-decoration:none;color:inherit;}
+header{background:linear-gradient(135deg,#25D366,#128C7E);color:white;text-align:center;padding:120px 20px;position:relative;overflow:hidden;}
+header::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.1);}
+header h1{font-size:3em;margin-bottom:20px;position:relative;z-index:1;}
+header p{font-size:1.3em;margin-bottom:30px;position:relative;z-index:1;}
+.btn{display:inline-block;background:#fff;color:#25D366;font-weight:bold;padding:18px 40px;border-radius:50px;transition:0.3s;position:relative;z-index:1;}
+.btn:hover{background:#25D366;color:white;transform:translateY(-3px);}
+
+/* Seções */
+section{padding:100px 20px;max-width:1200px;margin:0 auto;position:relative;z-index:1;}
+h2{text-align:center;font-size:2.5em;margin-bottom:50px;color:#128C7E;position:relative;}
+p{text-align:center;font-size:1.1em;line-height:1.6;margin-bottom:20px;max-width:800px;margin-left:auto;margin-right:auto;}
+.fade-in{opacity:0;transform:translateY(30px);transition:all 1s ease-out;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+/* Cards de serviços e portfólio */
+.card{background:white;border-radius:15px;padding:40px 30px;margin-bottom:40px;box-shadow:0 10px 30px rgba(0,0,0,0.15);transition:0.3s;}
+.card:hover{transform:translateY(-10px);}
+.card h3{color:#25D366;font-size:1.6em;margin-bottom:15px;}
+.card p{color:#555;font-size:1em;line-height:1.5;}
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;}
+
+/* Depoimentos */
+.testimonial-item{background:#128C7E;color:white;border-radius:15px;padding:40px 30px;box-shadow:0 10px 30px rgba(0,0,0,0.1);transition:0.3s;}
+.testimonial-item:hover{transform:translateY(-5px);}
+.testimonial-item p{font-style:italic;}
+.testimonial-item h4{margin-top:15px;color:#25D366;font-weight:bold;}
+
+/* Botão WhatsApp fixo */
+.whatsapp-fixed{position:fixed;bottom:30px;right:30px;z-index:100;background:#25D366;width:70px;height:70px;border-radius:50%;display:flex;justify-content:center;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,0.3);transition:0.3s;}
+.whatsapp-fixed:hover{background:#128C7E;}
+.whatsapp-fixed img{width:35px;height:35px;}
+
+/* Social links */
+.social-links{text-align:center;margin-top:25px;}
+.social-links a{margin:0 12px;font-size:1.6em;color:#128C7E;transition:0.3s;}
+.social-links a:hover{color:#25D366;}
+
+/* Footer */
+footer{text-align:center;padding:40px 20px;background:#333;color:white;}
+
+/* Responsividade */
+@media(max-width:768px){header h1{font-size:2.2em;}header p{font-size:1em;}section{padding:70px 15px;}}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>João - Consultoria Premium</h1>
+    <p>Transformando suas ideias em resultados reais e tangíveis</p>
+    <a class="btn" href="#contact">Fale comigo</a>
+</header>
+
+<!-- Sobre Mim -->
+<section class="fade-in" id="about">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Sou João, especialista em <strong>[Seu Serviço]</strong>. Ajudo profissionais e empresas a obter resultados concretos com estratégias personalizadas e práticas.</p>
+    <p>Meu foco é transformar suas ideias em ações eficientes, garantindo crescimento e lucro de forma sustentável.</p>
+</section>
+
+<!-- Serviços -->
+<section class="fade-in" id="services">
+    <h2>Meus Serviços</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Consultoria Personalizada</h3>
+            <p>Analiso seu negócio e crio soluções sob medida, otimizando processos e resultados.</p>
+        </div>
+        <div class="card">
+            <h3>Marketing Estratégico</h3>
+            <p>Campanhas inteligentes para aumentar vendas, engajamento e visibilidade online.</p>
+        </div>
+        <div class="card">
+            <h3>Suporte Contínuo</h3>
+            <p>Acompanhamento e ajustes constantes para garantir sucesso e crescimento real.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Portfólio / Cases -->
+<section class="fade-in" id="portfolio">
+    <h2>Portfólio & Cases de Sucesso</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Projeto Exemplo 1</h3>
+            <p>Aumentamos as vendas em 50% para [Cliente X] através de estratégia digital eficaz.</p>
+        </div>
+        <div class="card">
+            <h3>Projeto Exemplo 2</h3>
+            <p>Campanha social que dobrou o engajamento de [Cliente Y] nas redes em apenas 3 meses.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Depoimentos -->
+<section class="fade-in" id="testimonials">
+    <h2>Depoimentos</h2>
+    <div class="grid">
+        <div class="testimonial-item">
+            <p>"O João elevou nosso negócio a outro nível. Estratégias claras e resultados reais!"</p>
+            <h4>- Cliente Satisfeito</h4>
+        </div>
+        <div class="testimonial-item">
+            <p>"Profissionalismo e dedicação excepcionais. Recomendo sem dúvidas."</p>
+            <h4>- Cliente X</h4>
+        </div>
+    </div>
+</section>
+
+<!-- Contato -->
+<section class="fade-in" id="contact">
+    <h2>Entre em Contato</h2>
+    <a class="btn" href="https://wa.me/SEUNUMERO?text=Ol%C3%A1%2C+gostaria+de+saber+mais+sobre+seus+servi%C3%A7os" target="_blank">Conversar no WhatsApp</a>
+    <div class="social-links">
+        <a href="https://instagram.com/seuusuario" target="_blank">Instagram</a>
+        <a href="https://linkedin.com/in/seuusuario" target="_blank">LinkedIn</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    &copy; 2025 João | Todos os direitos reservados
+</footer>
+
+<!-- WhatsApp fixo -->
+<a href="https://wa.me/SEUNUMERO?text=Ol%C3%A1%2C+gostaria+de+saber+mais+sobre+seus+servi%C3%A7os" class="whatsapp-fixed" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<!-- Scripts -->
+<script>
+// Fade-in ao rolar
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = {threshold:0.3};
+const appearOnScroll = new IntersectionObserver((entries, observer)=>{
+    entries.forEach(entry=>{
+        if(!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+    });
+}, appearOptions);
+faders.forEach(fader=>appearOnScroll.observe(fader));
+
+// Pop-up WhatsApp inteligente
+window.addEventListener('load', ()=>{
+    setTimeout(()=>{
+        if(confirm('Deseja conversar comigo agora pelo WhatsApp e obter resultados rápidos?')){
+            window.open('https://wa.me/SEUNUMERO?text=Ol%C3%A1%2C+gostaria+de+saber+mais+sobre+seus+servi%C3%A7os','_blank');
+        }
+    },5000);
+});
+</script>
+
+</body>
+</html>
